@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bitwise Operator</title>
+        <link rel="stylesheet" href="css p2.css" />
+        <script src="script.js" defer></script> 
+    </head>
+    <body>
+        <div class="container">
+            <h2>Number Converter</h2>
+            <p>Enter two binary numbers to perfrom bitwise operations</p>
+            <input type="text" id="Number1" placeholder="Enter a number" />
+            <input type="text" id="Number2" placeholder="Enter a number" />
+            <br>
+
+            <p>Enter bitwise operator:</p>
+            <select id="operationType">
+                <option value="AND">AND operator</option>
+                <option value="OR">OR operator</option>
+                <option value="XOR">XOR operator</option>
+            </select>
+
+            <br><br>
+            <button onclick="operator()">Compute
+
+                
+            </button>
+            <div id="result2"></div>
+            <button onclick="resetForm3()">Reset</button>
+        </div>
+        <h3>Instructions</h3>
+        <p>For instructions on how to use the converter please click here:</p>
+        <button onclick="operatorInstructions()">View instructions</button>
+        <br>
+        <button onclick="window.location.href='main.html'">Home</button>
+    </body>
+</html>

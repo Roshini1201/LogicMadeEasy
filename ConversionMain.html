@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Number System Conversion</title>
+        <link rel="stylesheet" href="css p2.css" />
+        <script src="script.js" defer></script> 
+    </head>
+    <body>
+        <div class="container">
+            <h2>Number Converter</h2>
+            <input type="text" id="inputNumber" placeholder="Enter a number" />
+            <br>
+
+            <p>Enter Conversion Type:</p>
+            <select id="conversionType1">
+                <option value="dec">Decimal</option>
+                <option value="bin">Binary</option>
+                <option value="oct">Octal</option>
+                <option value="hex">Hexadecimal</option>
+            </select>
+
+            <span>→</span>
+            <select id="conversionType2">
+                <option value="dec">Decimal</option>
+                <option value="bin">Binary</option>
+                <option value="oct">Octal</option>
+                <option value="hex">Hexadecimal</option>
+            </select>
+
+            <br><br>
+            <button onclick="convert()">Convert</button>
+            <div id="result"></div>
+            <button onclick="resetForm1()">Reset</button>
+        </div>
+        <h3>Instructions</h3>
+        <p>For instructions on how to use the converter please click here:</p>
+        <button onclick="conversionInstructions()">View instructions</button>
+        <br>
+        <h3>Tutorial</h3>
+        <p>For viewing the tutorial on how to do number conversions please click here:</p>
+    <video width="500" controls>
+        <source src="conversions.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>        
+    <br><br>
+        <button onclick="window.location.href='main.html'">Home</button>
+    </body>
+</html>

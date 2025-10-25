@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Complement Calculator</title>
+        <link rel="stylesheet" href="css p2.css" />
+        <script src="script.js" defer></script> 
+    </head>
+    <body>
+        <div class="container">
+            <h2>Complement Calculator</h2>
+            <input type="text" id="inputNum" placeholder="Enter a number" />
+            <br>
+
+            <p>Enter Conversion Type:</p>
+            <select id="complementType">
+                <option value="one">1's complement</option>
+                <option value="two">2's complement</option>
+            </select>
+
+            <br><br>
+            <button onclick="complement()">Convert</button>
+            <div id="result1"></div>
+            <button onclick="resetForm2()">Reset</button>
+        </div>
+
+        <h3>Instructions</h3>
+        <p>For instructions on how to use the converter please click here:</p>
+        <button onclick="complementInstructions()">View instructions</button>
+        <h3>Tutorial</h3>
+        <p>For viewing the tutorial on how to do number conversions please click here:</p>
+        <video width="500" controls>
+            <source src="complements.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>   
+        <br>
+        <button onclick="window.location.href='main.html'">Home</button>
+    </body>
+</html>
